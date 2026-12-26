@@ -42,20 +42,17 @@ Many new retail entrepreneurs manage their finances without an accounting backgr
 | Area | Technology |
 |---|---|
 | Frontend | React (client-side rendering) |
-| Backend | Laravel (REST, JSON) |
+| Backend | Laravel |
 | Database | PostgreSQL |
+| Authentication | JWT Based |
 | AI | LLM API, called only from Laravel *(provider undecided)* |
 
 
 ## UI Design
 
-Mock UI: [BizTrack UI Mockup](https://aistudio.google.com/apps/ca9ff06d-43b8-4b58-ab68-9b105240b7e7?showAssistant=true&showPreview=true&fullscreenApplet=true)
-
-Built with **shadcn/ui** in light mode using the **Roboto** font. Navigation uses a left sidebar (**Dashboard, Income, Expenses, Invoices, Bills, Cash & Bank, Reports, AI Assistant**) with stat cards, simple tables, status badges, and shadcn-style charts designed to be understood without accounting knowledge.
+[BizTrack UI Mockup](https://aistudio.google.com/apps/ca9ff06d-43b8-4b58-ab68-9b105240b7e7?showAssistant=true&showPreview=true&fullscreenApplet=true)
 
 ## Project Features
-
-### 1. Exclusive Features
 
 - **AI Assistant Chat:** answers questions and supports decisions using the business's live backend-computed figures.
 - **Financial Health Overview:** summarizes financial position and flags dues, losses, and risks.
@@ -64,14 +61,6 @@ Built with **shadcn/ui** in light mode using the **Roboto** font. Navigation use
 - **Proactive Alerts:** highlights overdue invoices/bills, upcoming due dates, and low projected cash with clear reasons and next steps.
 
 > **AI Guardrails:** The backend calculates all figures; the model only explains them. It is read-only, never invents numbers, keeps profit separate from cash, uses plain language, presents advice as decision support, and only receives the requesting user's relevant data.
-
-### 2. Access and Accounting Rules
-
-- **Double-Entry Foundation:** every transaction creates a balanced journal entry (`debits = credits`) across `asset`, `liability`, `equity`, `income`, and `expense` accounts, keeping `Assets = Liabilities + Equity`.
-- **Plain-Action Entry:** users record everyday actions (e.g., cash sale, credit invoice, bill paid), and the system posts the underlying journal entries (moving stock cost from Inventory to Cost of goods sold on sale).
-- **Accurate Currency & Integrity:** BDT (`৳`) stored as `NUMERIC(14,2)` or integer paisa (no floating point); reports are derived from the ledger, never hand-edited. Posted entries are never edited or deleted — corrections use reversing entries.
-
-### 3. Core Features
 
 - **Income tracking:** add, view, and manage sales and other income with date, source, method, and amount.
 - **Expense tracking:** record spending with date, description, category, and amount.
