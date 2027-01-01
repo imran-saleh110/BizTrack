@@ -9,7 +9,7 @@ export default function Welcome() {
         <>
             <Head title="Welcome" />
             <div className="mb-6 w-full max-w-83.75 text-sm not-has-[nav]:hidden lg:max-w-4xl">
-                <nav className="flex items-center justify-end gap-4 mt-4">
+                <nav className="mt-4 flex items-center justify-end gap-4">
                     {auth.user ? (
                         <Link
                             href={dashboard()}

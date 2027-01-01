@@ -6,12 +6,11 @@ BizTrack is an AI-assisted business accounting web app that keeps the current st
 
 ## Team Members
 
-| ID | Name | Role |
-|---|---|---|
-| 00724105101071 | Imran Saleh | Lead |
-| 00724105101058 | MD Tahsin Haque | Back-end Developer |
+| ID             | Name                   | Role                |
+| -------------- | ---------------------- | ------------------- |
+| 00724105101071 | Imran Saleh            | Lead                |
+| 00724105101058 | MD Tahsin Haque        | Back-end Developer  |
 | 00724105101063 | Khalif Nowfel Solaiman | Front-end Developer |
-
 
 ## Project Overview
 
@@ -39,14 +38,13 @@ Many new retail entrepreneurs manage their finances without an accounting backgr
 
 ## Tech Stack
 
-| Area | Technology |
-|---|---|
-| Frontend | React (client-side rendering) |
-| Backend | Laravel |
-| Database | PostgreSQL |
-| Authentication | JWT Based |
-| AI | LLM API, called only from Laravel *(provider undecided)* |
-
+| Area           | Technology                                               |
+| -------------- | -------------------------------------------------------- |
+| Frontend       | React (client-side rendering)                            |
+| Backend        | Laravel                                                  |
+| Database       | PostgreSQL                                               |
+| Authentication | JWT Based                                                |
+| AI             | LLM API, called only from Laravel _(provider undecided)_ |
 
 ## UI Design
 
@@ -72,12 +70,12 @@ Many new retail entrepreneurs manage their finances without an accounting backgr
 
 ### 4. CRUD Operations
 
-| Data | Create | Read | Update | Delete |
-|---|---|---|---|---|
-| Accounts | User | User (own) | — | — |
-| Transactions | User | User (own) | Reversing entry | — |
-| Dashboard & Reports | Derived | User (own) | — | — |
-| AI Insights & Chat | — | User (own, read-only) | — | — |
+| Data                | Create  | Read                  | Update          | Delete |
+| ------------------- | ------- | --------------------- | --------------- | ------ |
+| Accounts            | User    | User (own)            | —               | —      |
+| Transactions        | User    | User (own)            | Reversing entry | —      |
+| Dashboard & Reports | Derived | User (own)            | —               | —      |
+| AI Insights & Chat  | —       | User (own, read-only) | —               | —      |
 
 ### 5. API Endpoints
 
